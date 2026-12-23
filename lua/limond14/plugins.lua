@@ -29,8 +29,11 @@ vim.pack.add({
     },
     'https://github.com/MunifTanjim/nui.nvim',
     'https://github.com/mfussenegger/nvim-dap',
-    'https://github.com/nvim-java/nvim-java'
+    'https://github.com/nvim-java/nvim-java',
 })
+
+vim.keymap.set({"n", "x", "o"}, "<C-/>", "gcc", {remap = true})
+vim.keymap.set({"i"}, "<C-/>", "<Esc>gcci", {remap = true})
 
 --java setup2
 
